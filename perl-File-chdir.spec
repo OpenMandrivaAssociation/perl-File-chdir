@@ -2,12 +2,11 @@
 
 Name:		perl-%{upstream_name}
 Version:	0.1011
-Release:	2
-
+Release:	3
 Summary:	A more sensible way to change directories
 License:	GPL+ or Artistic
 Group:		Development/Perl
-Url:		https://search.cpan.org/dist/%{upstream_name}
+Url:		https://metacpan.org/dist/File-chdir
 Source0:	https://cpan.metacpan.org/authors/id/D/DA/DAGOLDEN/File-chdir-%{version}.tar.gz
 #Old
 #Source0:	http://www.cpan.org/modules/by-module/File/File-chdir-%{version}.tar.gz
